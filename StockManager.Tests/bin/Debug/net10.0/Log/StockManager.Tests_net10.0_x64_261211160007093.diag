@@ -1,0 +1,23 @@
+2026-12-11T16:00:07.1026580+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.3+0b1d8b5f7b2186835e2cf26292f3478f7cca087e
+2026-12-11T16:00:07.1036322+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-12-11T16:00:07.1048331+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-12-11T16:00:07.1048395+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 16:00:07.075
+2026-12-11T16:00:07.1049502+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 14884
+2026-12-11T16:00:07.1049821+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.15
+2026-12-11T16:00:07.1049953+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Private.CoreLib.dll
+2026-12-11T16:00:07.1050107+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-12-11T16:00:07.1051172+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-11T16:00:07.1051298+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\scott\StockManager\TestResults --client-port 57533'
+2026-12-11T16:00:07.1061932+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-12-11T16:00:07.1476853+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-12-11T16:00:07.1630255+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-12-11T16:00:07.4586565+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '4.5.3' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform.'
+2026-12-11T16:00:07.4972525+00:00 mstest-trace INFORMATION DesktopTestSourceHost.GetResolutionPaths(): Not running in portable mode
+2026-12-11T16:00:07.4980583+00:00 mstest-trace INFORMATION DesktopTestSourceHost.SetupHost(): Creating assembly resolver with resolution paths C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0.
+2026-12-11T16:00:07.5789618+00:00 mstest-trace INFORMATION MSTestDiscoverer: Found 14 tests from source C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-11T16:00:07.5926198+00:00 mstest-trace INFORMATION DesktopTestSourceHost.GetResolutionPaths(): Not running in portable mode
+2026-12-11T16:00:07.5928191+00:00 mstest-trace INFORMATION DesktopTestSourceHost.SetupHost(): Creating assembly resolver with resolution paths C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0.
+2026-12-11T16:00:07.5928422+00:00 mstest-trace INFORMATION Created unit-test runner C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-11T16:00:07.6262959+00:00 mstest-trace INFORMATION Executing test TestAddStockDuplicateName
+2026-12-11T16:00:07.6704170+00:00 mstest-trace INFORMATION Executed test TestAddStockDuplicateName
+2026-12-11T16:00:07.6767993+00:00 mstest-trace INFORMATION Executed tests belonging to source C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll

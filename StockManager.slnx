@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="StockManager.Core/StockManager.Core.csproj" />
+  <Project Path="StockManager.Tests/StockManager.Tests.csproj" />
+  <Project Path="StockManager.UI/StockManager.UI.csproj" />
+</Solution>

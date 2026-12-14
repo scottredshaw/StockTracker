@@ -1,0 +1,81 @@
+2026-12-11T17:12:07.3178029+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.3+0b1d8b5f7b2186835e2cf26292f3478f7cca087e
+2026-12-11T17:12:07.3181973+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-12-11T17:12:07.3190130+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-12-11T17:12:07.3190152+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 17:12:07.289
+2026-12-11T17:12:07.3190830+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 20660
+2026-12-11T17:12:07.3191195+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.15
+2026-12-11T17:12:07.3191278+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Private.CoreLib.dll
+2026-12-11T17:12:07.3191369+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-12-11T17:12:07.3192015+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-11T17:12:07.3192086+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\scott\StockManager\TestResults --client-port 61689'
+2026-12-11T17:12:07.3199436+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-12-11T17:12:07.3555818+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-12-11T17:12:07.3679171+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-12-11T17:12:07.6912394+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '4.5.3' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform.'
+2026-12-11T17:12:07.7315350+00:00 mstest-trace INFORMATION DesktopTestSourceHost.GetResolutionPaths(): Not running in portable mode
+2026-12-11T17:12:07.7322868+00:00 mstest-trace INFORMATION DesktopTestSourceHost.SetupHost(): Creating assembly resolver with resolution paths C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0.
+2026-12-11T17:12:07.7808178+00:00 mstest-trace INFORMATION MSTestDiscoverer: Found 30 tests from source C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-11T17:12:07.7919482+00:00 mstest-trace INFORMATION DesktopTestSourceHost.GetResolutionPaths(): Not running in portable mode
+2026-12-11T17:12:07.7920478+00:00 mstest-trace INFORMATION DesktopTestSourceHost.SetupHost(): Creating assembly resolver with resolution paths C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0.
+2026-12-11T17:12:07.7920630+00:00 mstest-trace INFORMATION Created unit-test runner C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-11T17:12:07.8252824+00:00 mstest-trace INFORMATION Executing test AddStock_MultipleItems_GeneratesIncrementingIds
+2026-12-11T17:12:07.8253181+00:00 mstest-trace INFORMATION Executing test TestAddStockNullOrEmptyName
+2026-12-11T17:12:07.8253781+00:00 mstest-trace INFORMATION Executing test TestAddStockNullOrEmptyName
+2026-12-11T17:12:07.8254339+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8254390+00:00 mstest-trace INFORMATION Executing test TestAddStockNullOrEmptyName
+2026-12-11T17:12:07.8254733+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8254798+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8254839+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8829574+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8830011+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8830357+00:00 mstest-trace INFORMATION Executed test AddStock_MultipleItems_GeneratesIncrementingIds
+2026-12-11T17:12:07.8830611+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8831115+00:00 mstest-trace INFORMATION Executed test TestAddStockNullOrEmptyName
+2026-12-11T17:12:07.8831297+00:00 mstest-trace INFORMATION Executed test TestAddStockNullOrEmptyName
+2026-12-11T17:12:07.8831383+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-11T17:12:07.8831485+00:00 mstest-trace INFORMATION Executed test TestAddStockNullOrEmptyName
+2026-12-11T17:12:07.8906465+00:00 mstest-trace INFORMATION Executing test TestAddStockZeroPrice
+2026-12-11T17:12:07.8906530+00:00 mstest-trace INFORMATION Executing test TestViewNotEmptyList
+2026-12-11T17:12:07.8906593+00:00 mstest-trace INFORMATION Executing test TestAddStockNegativeValues
+2026-12-11T17:12:07.8906709+00:00 mstest-trace INFORMATION Executing test TestSearchEmptyList
+2026-12-11T17:12:07.8906752+00:00 mstest-trace INFORMATION Executing test TestSearchEmptyNullNameString
+2026-12-11T17:12:07.8906963+00:00 mstest-trace INFORMATION Executing test TestAddStockDuplicateName
+2026-12-11T17:12:07.8907162+00:00 mstest-trace INFORMATION Executing test TestViewEmptyList
+2026-12-11T17:12:07.8907287+00:00 mstest-trace INFORMATION Executing test TestAddStockNegativeValues
+2026-12-11T17:12:07.8918795+00:00 mstest-trace INFORMATION Executed test TestAddStockZeroPrice
+2026-12-11T17:12:07.8919477+00:00 mstest-trace INFORMATION Executing test TestSearchEmptyNullNameString
+2026-12-11T17:12:07.8919952+00:00 mstest-trace INFORMATION Executed test TestAddStockNegativeValues
+2026-12-11T17:12:07.8920189+00:00 mstest-trace INFORMATION Executed test TestAddStockNegativeValues
+2026-12-11T17:12:07.8920333+00:00 mstest-trace INFORMATION Executing test TestSearchEmptyNullNameString
+2026-12-11T17:12:07.8920762+00:00 mstest-trace INFORMATION Executing test TestSearchIncorrectName
+2026-12-11T17:12:07.8923425+00:00 mstest-trace INFORMATION Executed test TestSearchEmptyNullNameString
+2026-12-11T17:12:07.8923626+00:00 mstest-trace INFORMATION Executed test TestSearchEmptyNullNameString
+2026-12-11T17:12:07.8923785+00:00 mstest-trace INFORMATION Executed test TestSearchEmptyNullNameString
+2026-12-11T17:12:07.8924186+00:00 mstest-trace INFORMATION Executed test TestSearchEmptyList
+2026-12-11T17:12:07.8925449+00:00 mstest-trace INFORMATION Executed test TestSearchIncorrectName
+2026-12-11T17:12:07.8925489+00:00 mstest-trace INFORMATION Executed test TestViewEmptyList
+2026-12-11T17:12:07.8926758+00:00 mstest-trace INFORMATION Executing test TestSearchIncorrectCapitalisation
+2026-12-11T17:12:07.8927445+00:00 mstest-trace INFORMATION Executing test TestSearchCorrectNameInLargeList
+2026-12-11T17:12:07.8927783+00:00 mstest-trace INFORMATION Executing test TestUpdateItemNameEmptyOrNull
+2026-12-11T17:12:07.8927843+00:00 mstest-trace INFORMATION Executing test TestUpdateItemNameEmptyOrNull
+2026-12-11T17:12:07.8928287+00:00 mstest-trace INFORMATION Executing test TestUpdateItemNameEmptyOrNull
+2026-12-11T17:12:07.8928636+00:00 mstest-trace INFORMATION Executing test TestUpdateItemQuantityLessThanZero
+2026-12-11T17:12:07.8930351+00:00 mstest-trace INFORMATION Executed test TestViewNotEmptyList
+2026-12-11T17:12:07.8930788+00:00 mstest-trace INFORMATION Executing test TestUpdateItemIncorrectName
+2026-12-11T17:12:07.8931122+00:00 mstest-trace INFORMATION Executed test TestSearchIncorrectCapitalisation
+2026-12-11T17:12:07.8931906+00:00 mstest-trace INFORMATION Executing test TestUpdateItemCorrectName
+2026-12-11T17:12:07.8932013+00:00 mstest-trace INFORMATION Executed test TestAddStockDuplicateName
+2026-12-11T17:12:07.8933732+00:00 mstest-trace INFORMATION Executing test TestUpdateItemCorrectName
+2026-12-11T17:12:07.8934347+00:00 mstest-trace INFORMATION Executed test TestSearchCorrectNameInLargeList
+2026-12-11T17:12:07.8934754+00:00 mstest-trace INFORMATION Executing test TestUpdateItemCorrectName
+2026-12-11T17:12:07.8937397+00:00 mstest-trace INFORMATION Executed test TestUpdateItemNameEmptyOrNull
+2026-12-11T17:12:07.8937483+00:00 mstest-trace INFORMATION Executed test TestUpdateItemQuantityLessThanZero
+2026-12-11T17:12:07.8937536+00:00 mstest-trace INFORMATION Executed test TestUpdateItemNameEmptyOrNull
+2026-12-11T17:12:07.8937836+00:00 mstest-trace INFORMATION Executed test TestUpdateItemNameEmptyOrNull
+2026-12-11T17:12:07.8937924+00:00 mstest-trace INFORMATION Executing test TestMultipleUpdatesOnSameItem
+2026-12-11T17:12:07.8938779+00:00 mstest-trace INFORMATION Executed test TestUpdateItemIncorrectName
+2026-12-11T17:12:07.9233346+00:00 mstest-trace INFORMATION Executed test TestUpdateItemCorrectName
+2026-12-11T17:12:07.9233774+00:00 mstest-trace INFORMATION Executed test TestMultipleUpdatesOnSameItem
+2026-12-11T17:12:07.9234129+00:00 mstest-trace INFORMATION Executed test TestUpdateItemCorrectName
+2026-12-11T17:12:07.9280554+00:00 mstest-trace INFORMATION Executed test TestUpdateItemCorrectName
+2026-12-11T17:12:07.9291321+00:00 mstest-trace INFORMATION Executed tests belonging to source C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll

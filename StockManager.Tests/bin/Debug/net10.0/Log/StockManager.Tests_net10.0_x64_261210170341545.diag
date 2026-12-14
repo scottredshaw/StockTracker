@@ -1,0 +1,43 @@
+2026-12-10T17:03:41.5546008+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.3+0b1d8b5f7b2186835e2cf26292f3478f7cca087e
+2026-12-10T17:03:41.5552933+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-12-10T17:03:41.5565815+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-12-10T17:03:41.5565945+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 17:03:41.529
+2026-12-10T17:03:41.5566852+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 22436
+2026-12-10T17:03:41.5567061+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.15
+2026-12-10T17:03:41.5567168+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Private.CoreLib.dll
+2026-12-10T17:03:41.5567272+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-12-10T17:03:41.5568136+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-10T17:03:41.5568206+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\scott\StockManager\TestResults --client-port 61403'
+2026-12-10T17:03:41.5577770+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-12-10T17:03:41.5951553+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-12-10T17:03:41.6081435+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-12-10T17:03:41.8843713+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '4.5.3' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform.'
+2026-12-10T17:03:41.9233986+00:00 mstest-trace INFORMATION DesktopTestSourceHost.GetResolutionPaths(): Not running in portable mode
+2026-12-10T17:03:41.9244415+00:00 mstest-trace INFORMATION DesktopTestSourceHost.SetupHost(): Creating assembly resolver with resolution paths C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0.
+2026-12-10T17:03:41.9692416+00:00 mstest-trace INFORMATION MSTestDiscoverer: Found 11 tests from source C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-10T17:03:41.9809094+00:00 mstest-trace INFORMATION DesktopTestSourceHost.GetResolutionPaths(): Not running in portable mode
+2026-12-10T17:03:41.9810047+00:00 mstest-trace INFORMATION DesktopTestSourceHost.SetupHost(): Creating assembly resolver with resolution paths C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0.
+2026-12-10T17:03:41.9810179+00:00 mstest-trace INFORMATION Created unit-test runner C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll
+2026-12-10T17:03:42.0128373+00:00 mstest-trace INFORMATION Executing test TestAddStockNullOrEmptyName
+2026-12-10T17:03:42.0128519+00:00 mstest-trace INFORMATION Executing test TestAddStockNegativeValues
+2026-12-10T17:03:42.0128979+00:00 mstest-trace INFORMATION Executing test TestAddStockNullOrEmptyName
+2026-12-10T17:03:42.0129591+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0129861+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0130005+00:00 mstest-trace INFORMATION Executing test TestAddStockNullOrEmptyName
+2026-12-10T17:03:42.0130369+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0130665+00:00 mstest-trace INFORMATION Executing test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0719317+00:00 mstest-trace INFORMATION Executed test TestAddStockNegativeValues
+2026-12-10T17:03:42.0719627+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0796298+00:00 mstest-trace INFORMATION Executing test TestAddStockNegativeValues
+2026-12-10T17:03:42.0796350+00:00 mstest-trace INFORMATION Executing test TestAddStockZeroPrice
+2026-12-10T17:03:42.0802198+00:00 mstest-trace INFORMATION Executed test TestAddStockNegativeValues
+2026-12-10T17:03:42.0802750+00:00 mstest-trace INFORMATION Executing test TestAddStockDuplicateName
+2026-12-10T17:03:42.0805223+00:00 mstest-trace INFORMATION Executed test TestAddStockZeroPrice
+2026-12-10T17:03:42.0807405+00:00 mstest-trace INFORMATION Executed test TestAddStockDuplicateName
+2026-12-10T17:03:42.0855619+00:00 mstest-trace INFORMATION Executed test TestAddStockNullOrEmptyName
+2026-12-10T17:03:42.0855849+00:00 mstest-trace INFORMATION Executed test TestAddStockNullOrEmptyName
+2026-12-10T17:03:42.0856067+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0856657+00:00 mstest-trace INFORMATION Executed test TestAddStockNullOrEmptyName
+2026-12-10T17:03:42.0856892+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0889053+00:00 mstest-trace INFORMATION Executed test AddStock_ValidItems_AddsSuccessfully
+2026-12-10T17:03:42.0895729+00:00 mstest-trace INFORMATION Executed tests belonging to source C:\Users\scott\StockManager\StockManager.Tests\bin\Debug\net10.0\StockManager.Tests.dll

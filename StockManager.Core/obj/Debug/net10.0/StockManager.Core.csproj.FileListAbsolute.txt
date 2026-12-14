@@ -1,0 +1,12 @@
+C:\Users\scott\StockManager\StockManager.Core\bin\Debug\net10.0\StockManager.Core.deps.json
+C:\Users\scott\StockManager\StockManager.Core\bin\Debug\net10.0\StockManager.Core.dll
+C:\Users\scott\StockManager\StockManager.Core\bin\Debug\net10.0\StockManager.Core.pdb
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockManager.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockManager.Core.AssemblyInfoInputs.cache
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockManager.Core.AssemblyInfo.cs
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockManager.Core.csproj.CoreCompileInputs.cache
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockManager.Core.dll
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\refint\StockManager.Core.dll
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockManager.Core.pdb
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\ref\StockManager.Core.dll
+C:\Users\scott\StockManager\StockManager.Core\obj\Debug\net10.0\StockMan.49713B97.Up2Date

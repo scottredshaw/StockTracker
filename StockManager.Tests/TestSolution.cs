@@ -226,10 +226,10 @@ namespace StockManager.Tests
             _service.AddStock("Mouse", 19.99m, 25);
             _service.UpdateStock(name, quantity);
 
-            StockItem? TestObj = _service.SearchStock(name);
-            Assert.IsNotNull(TestObj);
-            Assert.AreEqual(name, TestObj.Name);
-            Assert.AreEqual(expected, TestObj.Quantity);
+            StockItem? testObj = _service.SearchStock(name);
+            Assert.IsNotNull(testObj);
+            Assert.AreEqual(name, testObj.Name);
+            Assert.AreEqual(expected, testObj.Quantity);
 
         }
 
@@ -280,6 +280,10 @@ namespace StockManager.Tests
             _service.DeleteStock("Mouse");
             //Meaning the Mouse stock item was deleted
             Assert.Throws<KeyNotFoundException>(() => _service.SearchStock("Mouse"));
+            Assert.IsNotNull(_service.SearchStock("Cable"));
+            Assert.IsNotNull(_service.SearchStock("Laptop"));
+
+            Assert.AreEqual(2, _service.ViewStock().Count);
         }
     }
 }

@@ -7,24 +7,23 @@ namespace StockManager.Core.InventoryService
 {
     public class InventoryService
     {
-        private List<StockItem> _stockItems = new List<StockItem>();
+        private readonly List<StockItem> _stockItems = new();
         public void AddStock(string name, decimal price, int quantity)
         {
-            bool exactMatchExists = _stockItems.Any(item => item.Name == name);
             if (string.IsNullOrWhiteSpace(name))
             {
-                throw new ArgumentNullException(name);
+                throw new ArgumentNullException("Name is empty or null", nameof(name));
             }
             if (quantity < 0) {
-                throw new ArgumentOutOfRangeException("Quantity must be greater than 0");
+                throw new ArgumentOutOfRangeException(nameof(quantity),"Quantity cannot be negative."); ;
             }
             if (price <= 0.0m)
             {
                 throw new ArgumentOutOfRangeException("Price must be greater than 0");
             }
+            bool exactMatchExists = _stockItems.Any(item => item.Name == name);
             if (exactMatchExists)
             {
-                Console.WriteLine("wh");
                 throw new ArgumentException("Item Name must be unique");
             }
             else
@@ -96,7 +95,7 @@ namespace StockManager.Core.InventoryService
             }
             StockItem? itemToRemove = _stockItems.FirstOrDefault(item => item.Name == name);
             if (itemToRemove != null) {
-                var removedBool = _stockItems.Remove(itemToRemove);
+                _stockItems.Remove(itemToRemove);
                 Console.WriteLine($"Removed {itemToRemove} item");
             }
             else

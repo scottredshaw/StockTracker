@@ -5,8 +5,200 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:StockManager.UI"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Stock Manager" Height="450" Width="600">
+    <TabControl>
+        <TabItem Header="Add and View Stock">
+            <Grid Margin="15">
 
-    </Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="250"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid Grid.Column="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="50"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Content="Add Stock" Grid.Column="0" Grid.Row="0"/>
+
+                    <StackPanel Grid.Row="1">
+                        <Label Content="Item Name:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="NameTextBox"
+                        Text="Name"
+                        Width="200"
+                        Height="30"
+                        GotFocus="NameTextBox_GotFocus"
+                       />
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="2">
+                        <Label Content="Item Qty:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="QuantityTextBox"
+                        Text="Quantity"
+                        Width="200"
+                        Height="30"
+                        GotFocus="QuantityTextBox_GotFocus"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="3">
+                        <Label Content="Item Price:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="PriceTextBox"
+                        Text="Price"
+                        Width="200"
+                        Height="30"
+                        GotFocus="PriceTextBox_GotFocus"/>  
+                    </StackPanel>
+
+                    <Button x:Name="AddStock"
+                    Content="Add Stock"
+                    Click="AddStock_Click"
+                    Width="200"
+                    Height="30"
+                    Grid.Row="4"/>
+                </Grid>
+
+                <Grid Grid.Column="1">
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Content="Inventory List"
+                       Height="420"
+                       Grid.Row="0"/>
+                    <DataGrid x:Name="StockDataGrid"
+                        AutoGenerateColumns="True"
+                        Grid.Row="1"
+                        Width="auto">
+                    </DataGrid>
+                </Grid>
+            </Grid>
+        </TabItem>
+
+        <TabItem Header="Edit Stock">
+            <Grid Margin="15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+
+                </Grid.ColumnDefinitions>
+
+                <Grid Grid.Column="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="50"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Content="Delete Stock" Grid.Column="0" Grid.Row="0" Grid.RowSpan="1"/>
+                    <StackPanel Grid.Row="1">
+                        <Label Content="Item Name:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="NameDeleteTextBox"
+                        Text="Name of item to delete"
+                        Width="200"
+                        Height="30"
+                        GotFocus="NameDeleteTextBox_GotFocus"
+                        Grid.Row="1"/>
+                    </StackPanel>
+                    <Button x:Name="DeleteStock"
+                    Content="Delete Stock"
+                    Click="DeleteStock_Click"
+                    Width="200"
+                    Height="30"
+                    Grid.Row="2"/>
+                </Grid>
+                <Grid Grid.Column="2">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="50"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Content="Update Stock" Grid.Column="1" Grid.Row="0" Grid.RowSpan="1"/>
+                    <StackPanel Grid.Row="1">
+                        <Label Content="Item Name:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="NameUpdateTextBox"
+                        Text="Name of item to update"
+                        Width="200"
+                        Height="30"
+                        GotFocus="NameUpdateTextBox_GotFocus"
+                        Grid.Row="1"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="2">
+                        <Label Content="Item Quantity:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="QuantityUpdateTextBox"
+                        Text="Quantity of item to update"
+                        Width="200"
+                        Height="30"
+                        GotFocus="QuantityUpdateTextBox_GotFocus"
+                        Grid.Row="2"/>
+                    </StackPanel>
+                    <Button x:Name="UpdateStock"
+                        Content="Update Stock"
+                        Click="UpdateStock_Click"
+                        Width="200"
+                        Height="30"
+                        Grid.Row="3"/>
+                </Grid>
+            </Grid>
+        </TabItem>
+
+        <TabItem Header="Search Stock">
+            <Grid Margin="15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="250"/>
+                    <ColumnDefinition Width="*"/>
+
+                </Grid.ColumnDefinitions>
+                <Grid Grid.Column="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="50"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Content="Search Stock" Grid.Column="0" Grid.Row="0" Grid.RowSpan="1"/>
+                    <StackPanel Grid.Row="1">
+                        <Label Content="Item Name:" FontSize="10" Margin="0,0,0,2"/>
+                        <TextBox x:Name="NameSearchTextBox"
+                        Text="Name of item"
+                        Width="200"
+                        Height="30"
+                        GotFocus="NameSearchTextBox_GotFocus"
+                        Grid.Row="1"/>
+                    </StackPanel>
+                    <Button x:Name="SearchStock"
+                        Content="Search Stock"
+                        Click="SearchStock_Click"
+                        Width="200"
+                        Height="30"
+                        Grid.Row="2"/>
+                </Grid>
+                <Grid Grid.Column="1">
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Label Content="Inventory List"
+                    Height="420"
+                    Grid.Row="0"/>
+                    <DataGrid x:Name="SearchStockDataGrid"
+                    AutoGenerateColumns="True"
+                    CanUserAddRows="False"
+                    Grid.Row="1">
+                    </DataGrid>
+                </Grid>
+            </Grid>
+        </TabItem>
+    </TabControl>
+
 </Window>
